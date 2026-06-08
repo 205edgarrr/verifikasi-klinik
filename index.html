@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klinik Bona Mitra Keluarga - Verifikasi Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: #f8fafc;
+        }
+        /* Memaksa browser mencetak warna grafis & menyembunyikan kontrol editor saat diprint */
+        @media print {
+            .no-print { display: none !important; }
+            body { background-color: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            .shadow-sm, .shadow-md { box-shadow: none !important; }
+            .border { border-color: #e2e8f0 !important; }
+        }
+    </style>
+</head>
+<body class="text-gray-800 min-h-screen flex flex-col antialiased">
+
+    <div class="no-print bg-amber-50 border-b border-amber-200 px-6 py-3 text-sm text-amber-900 shadow-sm">
+        <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-pen-to-square text-amber-600 text-base"></i>
+                <span>Silakan klik untuk unduh pdf.</span>
+            </div>
+            <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white font-medium px-4 py-1.5 rounded-lg text-xs transition shadow-sm flex items-center gap-1.5">
+                <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+            </button>
+        </div>
+    </div>
+
+    <div class="bg-white border-b border-gray-100 w-full shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div class="flex items-center space-x-4">
+                <div class="w-14 h-14 flex-shrink-0 flex items-center justify-center">
+                    <img src="BONA MITRA KELUARGA.webp" alt="Logo Klinik Bona Mitra Keluarga" class="max-w-full max-h-full object-contain">
+                </div>
+                <div>
+                    <h1 contenteditable="true" class="text-xl font-bold text-gray-900 tracking-tight leading-none focus:bg-white focus:outline-none rounded px-1">Klinik Bona Mitra Keluarga</h1>
+                    <p class="text-xs text-gray-400 mt-1.5 font-medium">
+                        Powered by 
+                        <span class="text-blue-600 font-bold tracking-tight inline-flex items-center">
+                            <i class="fa-solid fa-shield-halved mr-0.5 text-[10px]"></i>Assist.id
+                        </span>
+                    </p>
+                </div>
+            </div>
+            <div class="self-end sm:self-center">
+                <span class="inline-flex items-center gap-2 bg-blue-50 text-blue-600 text-xs font-bold px-4 py-1.5 rounded-full border border-blue-200 shadow-sm">
+                    <svg class="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="12" fill="#176bfb"/>
+                        <path d="M7.5 12.5L10.5 15.5L16.5 9.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    Terverifikasi
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <main class="flex-grow max-w-5xl w-full mx-auto px-4 sm:px-6 py-6 space-y-5">
+
+        <a href="https://TAUTAN_LINK_VERIFIKASI_ANDA_DISINI.com" target="_blank" class="block no-underline hover:opacity-95 transition">
+            <div class="bg-blue-50/50 border border-blue-100 rounded-xl p-5 flex items-start space-x-4">
+                <svg class="w-11 h-11 flex-shrink-0 mt-0.5" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="22" cy="22" r="22" fill="#176bfb"/>
+                    <path d="M14 23L19.5 28.5L30 17.5" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                
+                <div class="space-y-0.5 text-left">
+                    <h2 class="text-base font-bold text-gray-900">Surat Valid dan Terverifikasi</h2>
+                    <p class="text-xs text-gray-400 font-medium">
+                        Dokumen ini telah terverifikasi pada 
+                        <span contenteditable="true" class="focus:bg-amber-50 focus:outline-none px-0.5 rounded font-semibold text-gray-500">16-04-2026 (18:12)</span> 
+                        dan terdaftar dalam sistem kami.
+                    </p>
+                </div>
+            </div>
+        </a>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            
+            <div class="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-blue-50/40 px-5 py-3 border-b border-gray-100 flex items-center space-x-2 text-blue-600">
+                    <i class="fa-regular fa-user text-base"></i>
+                    <h3 class="font-bold text-sm text-gray-800">Data Pasien</h3>
+                </div>
+                <div class="p-5 grid grid-cols-2 gap-y-4 gap-x-4 text-xs">
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Nama Lengkap</span>
+                        <span contenteditable="true" class="text-gray-700 font-semibold focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">MOCHAMAD EDGAR MAHARDIKA</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Tanggal Lahir</span>
+                        <span contenteditable="true" class="text-gray-700 font-semibold focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">02-01-2005</span>
+                    </div>
+                    <div class="col-span-2">
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">NIK</span>
+                        <span contenteditable="true" class="text-gray-900 font-bold focus:bg-amber-50 focus:outline-none px-0.5 rounded block font-mono text-[13px]">3209200201050001</span>
+                    </div>
+                    <div class="col-span-2">
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Alamat</span>
+                        <span contenteditable="true" class="text-gray-600 font-medium focus:bg-amber-50 focus:outline-none px-0.5 rounded block leading-relaxed text-[12px]">SEKELIMUS NO.16 BANDUNG, JAWA BARAT</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm">
+                <div class="bg-blue-50/40 px-5 py-3 border-b border-gray-100 flex items-center space-x-2 text-blue-600">
+                    <i class="fa-regular fa-file-lines text-base"></i>
+                    <h3 class="font-bold text-sm text-gray-800">Informasi Tenaga Medis</h3>
+                </div>
+                <div class="p-5 grid grid-cols-2 gap-y-4 gap-x-4 text-xs">
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Nama Tenaga Medis</span>
+                        <span contenteditable="true" class="text-gray-700 font-semibold focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">dr. Titin Mulyawati</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Nomor SIP</span>
+                        <span contenteditable="true" class="text-gray-900 font-bold focus:bg-amber-50 focus:outline-none px-0.5 rounded block font-mono text-[12px] leading-tight">503/0543-SIP-DR/DPMPTSP/VII/2022</span>
+                    </div>
+                    <div class="col-span-2 mt-2">
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Fasilitas Kesehatan</span>
+                        <span contenteditable="true" class="text-gray-700 font-medium focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">Klinik Bona Mitra Keluarga</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="bg-white border border-gray-100 rounded-xl overflow-hidden shadow-sm">
+            <div class="bg-blue-50/40 px-5 py-3 border-b border-gray-100 flex items-center space-x-2 text-blue-600">
+                <i class="fa-regular fa-copy text-base"></i>
+                <h3 class="font-bold text-sm text-gray-800">Detail Surat</h3>
+            </div>
+            <div class="p-5 text-xs space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 border-b border-gray-50 pb-4">
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Jenis Surat</span>
+                        <span contenteditable="true" class="text-gray-700 font-medium focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">Surat Keterangan Sakit</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Nomor Surat</span>
+                        <span contenteditable="true" class="text-gray-700 font-medium focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">-</span>
+                    </div>
+                    <div>
+                        <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1" style="font-size: 10px;">Berlaku</span>
+                        <span contenteditable="true" class="text-gray-700 font-medium focus:bg-amber-50 focus:outline-none px-0.5 rounded block text-[13px]">03-07-2026 s/d 03-07-2026</span>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50/60 border border-gray-100 rounded-lg p-4">
+                    <span class="text-gray-400 block font-medium uppercase tracking-wider mb-1.5" style="font-size: 10px;">Keterangan</span>
+                    <p contenteditable="true" class="text-gray-700 text-[13px] leading-relaxed focus:bg-amber-50 focus:outline-none rounded px-0.5">
+                        Pasien memerlukan istirahat selama 1 hari, karena: <span class="font-semibold text-gray-800">SUNAT.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-white border border-gray-100 rounded-xl py-4 px-6 text-center shadow-sm">
+            <p contenteditable="true" class="text-xs text-gray-400 font-medium leading-relaxed focus:bg-amber-50 focus:outline-none rounded px-1">
+                Dokumen ini telah diverifikasi secara digital. Untuk pertanyaan lebih lanjut, silakan hubungi fasilitas kesehatan yang tertera.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="bg-white border-t border-gray-200 py-4 text-center text-[11px] text-gray-400 font-medium no-print">
+        <p>&copy; 2026 Klinik Bona Mitra Keluarga & Assist.id. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
